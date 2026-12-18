@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setayesh Yavari</title>
+<meta name="claude:search" content="Personal academic portfolio website for a robotics PhD student. Visitors read about her research projects, publications, talks, awards and contact links. Purple and gold layout with a large portrait in the opening section, similar to a faculty or grad student homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141018);--ink:light-dark(#1b1424,#efeaf5);--mute:light-dark(#5d5568,#aaa1b6);--line:light-dark(#e6e1ec,#2c2436);--pur:#461d7c;--pur2:light-dark(#461d7c,#b99be6);--gold:#fdd023;--card:light-dark(#f6f3f9,#1d1724)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:112%;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:28px}
+a{color:var(--pur2);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--pur);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:Archivo,sans-serif;font-stretch:112%;font-size:18px;flex:none}
+nav .links{display:flex;gap:18px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;color:#fff;text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0;opacity:.85}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;box-shadow:inset 0 -2px var(--gold)}
+@media(max-width:720px){nav b{display:none}nav .links{margin-left:0}}
+</style>
+<nav><div class="wrap"><b>Setayesh Yavari</b><div class="links">
+<a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#moments">Photos</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--pur);color:#fff;border:0;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:end}
+.hero .txt{padding-bottom:64px}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;letter-spacing:-.01em}
+.hero .role{font-size:clamp(18px,2vw,22px);margin:20px 0 24px;max-width:34em;color:#e9e1f5}
+.hero .role strong{color:var(--gold);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.tags span{border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:5px 14px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btns a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;font-size:15px}
+.btns .p{background:var(--gold);color:#1b1424}
+.btns .s{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btns a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.photo{position:relative;align-self:end}
+.photo::before{content:"";position:absolute;inset:12% -40% 0 18%;background:var(--gold);border-radius:12px 12px 0 0}
+.photo img{position:relative;display:block;width:100%;max-width:440px;margin-left:auto;border-radius:10px 10px 0 0}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:8px}.hero .txt{padding-bottom:24px}.photo img{max-width:340px;margin:0 auto}.photo::before{inset:20% 8% 0 8%}}
+</style>
+<header class="hero"><div class="wrap">
+<div class="txt">
+<h1>Setayesh Yavari</h1>
+<p class="role">PhD student in Mechanical Engineering (minor in Computer Science) at <strong>Louisiana State University</strong>, building soft and continuum robots in the ICORE Lab with Dr. Hunter B. Gilbert.</p>
+<div class="tags"><span>Soft and continuum robots</span><span>Optimal control</span><span>Mechatronics</span><span>Machine learning</span></div>
+<div class="btns">
+<a class="p" href="#contact">Get in touch</a>
+<a class="s" href="cv.pdf">CV (PDF)</a>
+<a class="s" href="https://scholar.google.com/citations?user=Vvl75TEAAAAJ&hl=en">Google Scholar</a>
+<a class="s" href="https://www.linkedin.com/in/setayesh-yavari">LinkedIn</a>
+</div>
+</div>
+<div class="photo"><img src="portrait.jpg" alt="Portrait of Setayesh Yavari"></div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px}
+.about p{margin:0 0 16px;max-width:62ch}
+.facts{display:grid;gap:22px;align-content:start}
+.fact{border-left:4px solid var(--gold);padding-left:16px}
+.fact b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:30px;color:var(--pur2);line-height:1.1}
+.fact span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:32px}}
+</style>
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<div class="about">
+<div>
+<p>I'm a PhD student at Louisiana State University, where I also finished my M.S. in Mechanical Engineering in 2025. Before coming to LSU I studied Aerospace Engineering at K. N. Toosi University of Technology in Tehran.</p>
+<p>My work mixes hardware with math, and code is what holds them together. On the hardware side I build tendon-driven soft robots, like a six-legged soft hexapod that can crawl inside pipes and industrial equipment for inspection. On the math side I set up co-design and optimal-control problems that decide how a continuum leg should be built and how it should move to be fast and energy efficient.</p>
+<p>A lot of my work is programming. I write the optimization code in MATLAB with CasADi, the embedded control for the robots on Arduino, and analysis tools in Python and C++. I'm also doing a minor in Computer Science, and machine learning is one of my main research interests. My first ML project was my bachelor's thesis, where I trained a neural network to steer a spacecraft around an asteroid.</p>
+<p>I also review for IEEE T-ASE, ICRA and RoboSoft, and I was named Best Teaching Assistant of the Semester for the Instrumentation Lab.</p>
+</div>
+<div class="facts">
+<div class="fact"><b>4.0 / 4.0</b><span>GPA in both the M.S. and Ph.D. at LSU</span></div>
+<div class="fact"><b>5 publications</b><span>Conference papers at IEEE CCTA, ASME IDETC and the LSU Control Symposium, plus two theses</span></div>
+<div class="fact"><b>Field tested</b><span>Robotic inspection tool trialed at Flowserve's pump repair facility in 2025</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.proj article{background:var(--card);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.proj article>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.proj .in{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.proj .yr{font-size:14px;color:var(--mute);margin-bottom:8px}
+.proj h3{font-size:21px;font-weight:700;margin-bottom:12px}
+.proj p{margin:0 0 14px;font-size:15.5px}
+.proj .more{margin-top:auto;font-size:15px;font-weight:600}
+.feature{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.2fr);background:var(--pur);color:#fff;border-radius:10px;overflow:hidden;margin-bottom:20px}
+.feature video,.feature img{width:100%;height:100%;object-fit:cover;display:block;max-height:560px;background:#2a1050}
+.feature .tx{padding:32px;align-self:center}
+.feature video{max-height:none}
+.stack2{display:grid;grid-template-rows:1fr auto;gap:4px;background:var(--pur)}
+.stack2>img{object-fit:cover;min-height:0}
+.stack2 figure{margin:0;background:#fff}
+.stack2 figure img{height:auto;max-height:none;object-fit:contain;background:#fff}
+.stack2 figcaption{font-size:13px;color:#5d5568;padding:0 12px 10px}
+.feature .yr{color:var(--gold);margin:0 0 8px;font-size:14px}
+.feature h3{font-size:clamp(24px,3vw,30px);margin-bottom:14px}
+.feature p{color:#e9e1f5;margin:0 0 12px}
+.feature a{color:var(--gold);font-weight:600}
+.feature .nums{display:flex;flex-wrap:wrap;gap:24px;margin:18px 0}
+.feature .nums b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:34px;color:var(--gold);line-height:1}
+.feature .nums span{font-size:14px;color:#d8cceb}
+@media(max-width:960px){.feature{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.feature .tx{grid-column:1/-1}.feature video,.feature img{max-height:420px}}
+.f2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:var(--card);border-radius:10px;overflow:hidden;margin-bottom:20px}
+.f2 .media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px;background:var(--bg)}
+.f2 .media img,.f2 .media video{width:100%;height:100%;object-fit:cover;display:block}
+.f2 .media .top{grid-column:1/-1;aspect-ratio:4/3}
+.f2 .media .sub{aspect-ratio:4/3}
+.f2 .tx{padding:32px;align-self:center}
+.f2 .yr{color:var(--mute);margin:0 0 8px;font-size:14px}
+.f2 h3{font-size:clamp(24px,3vw,30px);margin-bottom:14px}
+.f2 p{margin:0 0 12px}
+.f2 a{font-weight:600}
+@media(max-width:860px){.f2{grid-template-columns:1fr}}
+</style>
+<section id="research"><div class="wrap">
+<h2>Research</h2>
+<div class="feature">
+<video src="hexapod-walk.mp4" poster="hexapod-walk-poster.jpg" autoplay muted loop playsinline controls aria-label="The soft hexapod walking forward on carpet next to a measuring stick"></video>
+<div class="stack2"><img src="hexapod-v2.jpg" alt="The soft hexapod robot with six blue and green tendon-driven continuum legs and red feet"><figure><img src="hexapod-cad.jpg" alt="CAD model of the hexapod showing the Arduino and voltage converter in the central body"><figcaption>CAD model with the Arduino and voltage converter in the body</figcaption></figure></div>
+<div class="tx">
+<p class="yr">M.S. thesis, 2023 to 2025</p>
+<h3>A soft hexapod that walks on tendon-driven continuum legs</h3>
+<p>Pipes, tanks and machine housings are hard places to inspect because rigid robots get stuck and people can't fit. We built a six-legged robot whose legs are flexible continuum segments, each bent by tendons pulled from servos on the body. In the video it walks forward on carpet next to a measuring stick.</p>
+<p>We designed the legs, compared several structures with FEA and physical stiffness tests, wired the embedded control electronics and wrote the walking gaits.</p>
+<div class="nums"><div><b>6</b><span>continuum legs</span></div><div><b>12</b><span>servos</span></div></div>
+<a href="https://repository.lsu.edu/gradschool_theses/6193">Read the thesis</a>
+</div>
+</div>
+<div class="f2">
+<div class="media">
+<img class="top" src="flowserve-team.jpg" alt="Setayesh and a labmate in safety vests testing the hand-held robot on a large industrial pump at Flowserve">
+<img class="sub" src="ctr-field.jpg" alt="The hand-held concentric tube robot with nitinol tubes, LED light and microcamera aimed into a pump casing" style="object-position:80% 50%">
+<video class="sub" src="flowserve-clip.mp4" autoplay muted loop playsinline aria-label="Short clip from the field test at Flowserve"></video>
+</div>
+<div class="tx">
+<p class="yr">Field test at Flowserve, Baton Rouge, 2025</p>
+<h3>A hand-held concentric tube robot for pump inspection</h3>
+<p>Large industrial pumps have internal surfaces that are almost impossible to see during a repair. Our robot is a tentacle of nested, pre-curved nitinol tubes with an LED and a microcamera at the tip. Rotating and sliding the tubes steers the tip into the casing.</p>
+<p>We took it to Flowserve's regional pump repair facility and tested it on real pumps to see how well it could reach hard-to-access internal components.</p>
+<a href="https://doi.org/10.1115/DETC2025-169474">ASME IDETC 2025 paper</a>
+</div>
+</div>
+<div class="proj">
+
+<article><img src="imece-poster.jpg" alt="Setayesh presenting her poster on the Switchable Magnetic Connector at ASME IMECE 2024" style="object-position:50% 20%"><div class="in"><div class="yr">ASME IMECE 2024, Portland, OR</div><h3>A switchable magnetic connector for modular soft robots</h3><p>The Switchable Magnetic Connector (SMAC) holds soft robot modules together with a permanent magnet core inside a ferromagnetic circuit, and a small circuit briefly demagnetizes it so a module can be released on command. I worked on the electromagnetic modeling and the prototype design.</p></div></article>
+<article><div class="in"><div class="yr">Ph.D., ongoing</div><h3>Co-design and optimal control of continuum legs</h3><p>How stiff, heavy and strongly actuated should a tendon-driven leg be? I pose the leg design and its motion as a single optimization in MATLAB with CasADi and IPOPT, then study the tradeoffs between accuracy, actuation limits and energy.</p><a class="more" href="https://doi.org/10.31390/lsucontrol.26.19">LSU Control Symposium paper</a></div></article>
+<article><div class="in"><div class="yr">2024</div><h3>Formation control of solar sail tethers</h3><p>Control laws that keep the tethers of an electrostatic solar sail in formation. The paper appeared at IEEE CCTA 2024 in the UK and I presented it at the LSU MIE Graduate Research Conference.</p><a class="more" href="https://doi.org/10.1109/CCTA60707.2024.10666560">IEEE CCTA paper</a></div></article>
+<article><div class="in"><div class="yr">B.S. thesis, 2022</div><h3>Neural network control of a spacecraft near an asteroid</h3><p>An artificial neural network that steers a spacecraft with continuous thrust to hold an orbit around an asteroid, written in MATLAB and Python.</p></div></article>
+</div>
+</div></section>
+
+<style>
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pubs li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pubs .y{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:26px;color:var(--pur2);line-height:1.1}
+.pubs .t{font-weight:600;display:block;margin-bottom:4px}
+.pubs .a{color:var(--mute);font-size:15px;display:block}
+.pubs .a u{text-decoration:none;color:var(--ink);font-weight:600}
+.pubs .v{font-size:15px;font-style:italic}
+.pubs .k{display:inline-block;font-size:13px;font-style:normal;background:var(--gold);color:#1b1424;border-radius:4px;padding:1px 8px;margin-right:8px}
+@media(max-width:600px){.pubs li{grid-template-columns:1fr;gap:4px}.pubs .y{font-size:20px}}
+</style>
+<section id="publications"><div class="wrap">
+<h2>Publications</h2>
+<ol class="pubs" id="pubs"></ol>
+<p style="margin-top:24px;font-size:15px;color:var(--mute)">Full list on <a href="https://scholar.google.com/citations?user=Vvl75TEAAAAJ&hl=en">Google Scholar</a>.</p>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0}
+.tl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl time{color:var(--mute);font-size:15px;padding-top:2px}
+.tl b{display:block;font-weight:600}
+.tl span{font-size:15px;color:var(--mute)}
+@media(max-width:600px){.tl div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="talks"><div class="wrap">
+<h2>Talks and posters</h2>
+<div class="tl" id="talklist"></div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.gal figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:var(--card)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;color:#fff;font-size:14.5px;background:linear-gradient(transparent,rgba(20,10,30,.8))}
+.gal .big{grid-row:span 2}
+.gal .wide{grid-column:span 2}
+@media(max-width:820px){.gal{grid-template-columns:1fr 1fr}.gal .big{grid-row:auto;grid-column:span 2}.gal .wide{grid-column:span 2}}
+</style>
+<section id="moments"><div class="wrap">
+<h2>Moments</h2>
+<div class="gal">
+<figure class="big"><img src="graduation.jpg" alt="Setayesh in her graduation gown holding flowers in front of LSU Tiger Stadium"><figcaption>M.S. graduation at Tiger Stadium, 2025</figcaption></figure>
+<figure class="wide"><img src="cisia-talk.jpg" alt="Setayesh giving a talk on the tentacle-like robotic system at the Lod Cook Alumni Center"><figcaption>Talk at the CISIA Conference, LSU</figcaption></figure>
+<figure><img src="tiger.jpg" alt="Setayesh next to the bronze tiger statue on LSU campus" style="object-position:50% 60%"><figcaption>With the tiger on graduation day</figcaption></figure>
+<figure><img src="imece-poster.jpg" alt="Setayesh at her ASME IMECE poster" style="object-position:70% 30%"><figcaption>Poster at ASME IMECE 2024</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px}
+.job{padding:0 0 26px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.job:last-child{border:0;margin:0}
+.job h3{font-size:20px;font-weight:700}
+.job .w{color:var(--mute);font-size:15px;margin:6px 0 10px}
+.job ul{margin:0;padding-left:20px;font-size:15.5px}
+.job li{margin-bottom:6px}
+.skills{display:grid;gap:18px;margin-top:8px}
+.skills b{display:block;margin-bottom:8px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border-radius:6px;padding:5px 12px;font-size:14.5px}
+</style>
+<section id="experience"><div class="wrap two">
+<div>
+<h2>Experience</h2>
+<div class="job"><h3>Graduate Researcher, ICORE Lab</h3><div class="w">Louisiana State University · 2023 to present</div>
+<ul><li>Built and tested a tendon-driven soft hexapod for internal infrastructure inspection.</li><li>Formulated leg co-design and optimal-control problems with CasADi and nonlinear optimization.</li><li>Contributed to a hand-held concentric tube robot and a reconfigurable magnetic connector for modular soft robots.</li></ul></div>
+<div class="job"><h3>Industrial field validation</h3><div class="w">Flowserve Regional Pump Repair Facility · 2025</div>
+<ul><li>Field tested a hand-held robotic inspection device on hard-to-reach internal parts of industrial pumps.</li></ul></div>
+<div class="job"><h3>Graduate Teaching Assistant</h3><div class="w">Louisiana State University · 2023 to 2025</div>
+<ul><li>Taught in the controls, dynamics and instrumentation lab courses, where I led lab sections and helped students connect modeling and measurement to real hardware.</li><li>Answered technical questions, kept the lab equipment running and gave feedback on assignments and experiments. Named Best Teaching Assistant of the Semester for the Instrumentation Lab.</li></ul></div>
+<div class="job"><h3>Teaching Assistant</h3><div class="w">K. N. Toosi University of Technology, Tehran · 2021 to 2022</div>
+<ul><li>Helped teach MATLAB Programming and Structural Analysis and supported students in both courses.</li></ul></div>
+<div class="job"><h3>R&amp;D Intern</h3><div class="w">Siba Motor Company, Tehran · 2021</div>
+<ul><li>Worked on market analysis, industry standards, UNECE regulations and EU directives for motor vehicles.</li></ul></div>
+<h2 style="margin-top:48px">Education</h2>
+<div class="job"><h3>Ph.D., Mechanical Engineering</h3><div class="w">Louisiana State University · 2023 to present · Minor in Computer Science · GPA 4.0</div></div>
+<div class="job"><h3>M.S., Mechanical Engineering</h3><div class="w">Louisiana State University · 2023 to 2025 · GPA 4.0</div></div>
+<div class="job"><h3>B.S., Aerospace Engineering</h3><div class="w">K. N. Toosi University of Technology, Tehran · 2018 to 2023 · Ranked 4th of 46</div></div>
+</div>
+<div>
+<h2>Skills</h2>
+<div class="skills" id="skills"></div>
+<h2 id="awards" style="margin-top:56px">Awards</h2>
+<div class="tl" id="awardlist"></div>
+<h2 style="margin-top:56px">Reviewing</h2>
+<div class="tl" id="reviewlist"></div>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--pur);color:#fff;border:0}
+.contact h2{color:#fff}
+.contact p{color:#e9e1f5;max-width:52ch;margin:0 0 28px;font-size:18px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.cgrid a,.cgrid div{display:block;background:rgba(255,255,255,.08);border-radius:8px;padding:18px 20px;color:#fff;text-decoration:none}
+.cgrid small{display:block;color:var(--gold);font-size:14px;margin-bottom:4px}
+.cgrid span{overflow-wrap:anywhere}
+.cgrid a:hover,.cgrid a:focus-visible{background:rgba(255,255,255,.16)}
+footer{background:var(--pur);color:#c9bde0;font-size:14px;padding:24px 0 32px;border-top:1px solid rgba(255,255,255,.15)}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>I'm happy to talk about soft robotics, collaborations and internship or research opportunities.</p>
+<div class="cgrid">
+<a href="mailto:syavar1@lsu.edu"><small>LSU email</small><span>syavar1@lsu.edu</span></a>
+<a href="mailto:setayesh.yavariii@gmail.com"><small>Gmail</small><span>setayesh.yavariii@gmail.com</span></a>
+<a href="https://www.linkedin.com/in/setayesh-yavari"><small>LinkedIn</small><span>linkedin.com/in/setayesh-yavari</span></a>
+<a href="https://scholar.google.com/citations?user=Vvl75TEAAAAJ&hl=en"><small>Google Scholar</small><span>Publications and citations</span></a>
+<a href="https://icorelab.github.io/people/setayesh-yavari/"><small>ICORE Lab</small><span>Lab profile page</span></a>
+<div><small>Office</small><span>3277-1 Patrick F. Taylor Hall, LSU, Baton Rouge, LA</span></div>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Setayesh Yavari</div></footer>
+
+<script>
+{
+const pubs=[
+["2026","Co-design and optimal control of a 2D tendon-driven continuum leg for fast and energy-efficient motion","<u>S. Yavari</u>, F. O. Olawoyin, D. A. Emerson, H. B. Gilbert","LSU Symposium on Control, Learning, and Intelligent Systems, Baton Rouge, LA","https://doi.org/10.31390/lsucontrol.26.19","Conference"],
+["2025","A hand-held tentacle-like concentric tube robotic system for structural integrity assessment","P. Molaei, <u>S. Yavari</u>, R. Edwards, Q. Wells, J. Matthews, H. B. Gilbert","ASME IDETC-CIE 2025, 49th Mechanisms and Robotics Conference, Anaheim, CA","https://doi.org/10.1115/DETC2025-169474","Conference"],
+["2025","Soft hexapod robot with tendon-driven continuum legs for internal infrastructure inspection","<u>S. Yavari</u>","M.S. thesis, Louisiana State University, no. 6193","https://repository.lsu.edu/gradschool_theses/6193","Thesis"],
+["2024","Formation control of the tethers of an electrostatic solar sail","<u>S. Yavari</u>, F. Sahebsara, M. de Queiroz, M. Snellgrove","IEEE Conference on Control Technology and Applications (CCTA), Newcastle upon Tyne, UK, pp. 184 to 189","https://doi.org/10.1109/CCTA60707.2024.10666560","Conference"],
+["2022","Controlled spacecraft orbit around an asteroid via continuous thrust using artificial neural network in MATLAB and Python","<u>S. Yavari</u>","B.S. thesis, K. N. Toosi University of Technology","","Thesis"]];
+document.getElementById('pubs').innerHTML=pubs.map(([y,t,a,v,l,k])=>`<li><div class="y">${y}</div><div>${l?`<a class="t" href="${l}">${t}</a>`:`<span class="t">${t}</span>`}<span class="a">${a}</span><span class="v"><span class="k">${k}</span>${v}</span></div></li>`).join('');
+
+const talks=[
+["Dec 2026","Handheld and soft-legged hexapod robot","Oral and poster, CISIA Conference, Baton Rouge"],
+["Jun 2026","Soft-legged hexapod robot","Oral and poster, CISIA Conference, Baton Rouge"],
+["May 2026","Co-design and optimal control of a 2D tendon-driven continuum leg","Poster, LSU Control Symposium, Baton Rouge"],
+["Dec 2025","Soft-legged robot","Oral and poster, CISIA Conference, Baton Rouge"],
+["Apr 2025","Formation control of the tethers of an electrostatic solar sail","Oral, LSU MIE Graduate Research Conference (Second Best Presenter)"],
+["Nov 2024","Enabling robust and reconfigurable modular soft robots with a switchable magnetic connector design","Poster, ASME IMECE, Portland, OR"]];
+const row=([d,b,s])=>`<div><time>${d}</time><div><b>${b}</b><span>${s}</span></div></div>`;
+document.getElementById('talklist').innerHTML=talks.map(row).join('');
+
+document.getElementById('awardlist').innerHTML=[
+["2025","Second Best Presenter","LSU MIE Graduate Research Conference"],
+["LSU","Best Teaching Assistant of the Semester","Instrumentation Lab"],
+["2015","Winner, 17th Kharazmi Youth Festival","For a temperature-preserving butter mold"],
+["2015","Accepted, 24th International Mathematics Competition",""],
+["2011","Winner, Provincial Soccer Robot Competition",""]].map(row).join('');
+
+document.getElementById('reviewlist').innerHTML=[
+["2025 to now","IEEE Transactions on Automation Science and Engineering",""],
+["2026","ICRA 2027","IEEE International Conference on Robotics and Automation"],
+["2026","RoboSoft 2027","Delegate reviewer"],
+["2026","LSU Control Symposium",""]].map(row).join('');
+
+const skills=[
+["Programming and computation",["MATLAB / Simulink","Python","C++","Fortran","CasADi","IPOPT","Numerical optimization"]],
+["CAD, simulation and analysis",["SOLIDWORKS","ANSYS (FEA)","CATIA","ADAMS"]],
+["Robotics and hardware",["Arduino","Embedded servo control","Sensor integration","3D printing","Laser micromachining"]]];
+document.getElementById('skills').innerHTML=skills.map(([h,c])=>`<div><b>${h}</b><div class="chips">${c.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
